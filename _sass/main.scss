@@ -1,0 +1,90 @@
+/* ── Retro Pixel / 8-bit Game aesthetic ── */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323:wght@400&display=swap');
+
+:root {
+  --green: #39ff14;
+  --cyan: #00e5ff;
+  --yellow: #ffd700;
+  --red: #ff4444;
+  --bg: #0a0a14;
+  --surface: #14142a;
+  --border: #2a2a4a;
+  --text: #e8e8ff;
+  --muted: #8888aa;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; image-rendering: pixelated; }
+body { font-family: 'VT323', monospace; background: var(--bg); color: var(--text); font-size: 1.1rem; line-height: 1.5; }
+h1, h2, h3, .logo-pixel, .pixel-nav, .pixel-footer { font-family: 'Press Start 2P', monospace; }
+a { color: var(--cyan); text-decoration: none; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+
+/* Header */
+.pixel-header { background: var(--surface); border-bottom: 4px solid var(--green); }
+.pixel-header .container { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.5rem; flex-wrap: wrap; gap: 1rem; }
+.logo-pixel { font-size: 0.7rem; color: var(--green); text-shadow: 2px 2px 0 rgba(57,255,20,0.3); display: flex; align-items: center; gap: 0.75rem; }
+.pixel-mascot { font-size: 1.5rem; }
+.pixel-nav { display: flex; gap: 1.5rem; font-size: 0.5rem; }
+.pixel-nav a { color: var(--text); padding: 0.5rem; border: 2px solid transparent; }
+.pixel-nav a:hover { border-color: var(--green); color: var(--green); background: rgba(57,255,20,0.05); }
+
+/* XP Bar */
+.xp-bar-global { background: #0a0a14; border-top: 2px solid var(--border); padding: 0.5rem 1.5rem; display: flex; align-items: center; gap: 1rem; }
+.xp-label { font-family: 'Press Start 2P', monospace; font-size: 0.45rem; color: var(--yellow); white-space: nowrap; }
+.xp-track { flex: 1; height: 12px; background: var(--border); border: 2px solid #3a3a5a; position: relative; }
+.xp-fill { height: 100%; background: linear-gradient(90deg, var(--green), var(--cyan)); box-shadow: 0 0 8px var(--green); }
+.xp-value { font-family: 'Press Start 2P', monospace; font-size: 0.45rem; color: var(--cyan); white-space: nowrap; }
+
+/* Hero */
+.pixel-hero { text-align: center; padding: 4rem 1.5rem; position: relative; }
+.pixel-hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 50%, rgba(57,255,20,0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+.level-badge { display: inline-block; background: var(--yellow); color: #0a0a14; padding: 0.25rem 0.75rem; font-family: 'Press Start 2P', monospace; font-size: 0.5rem; margin-bottom: 1.5rem; border-bottom: 3px solid #b8860b; }
+.pixel-hero h1 { font-size: 1.1rem; color: var(--green); text-shadow: 3px 3px 0 rgba(57,255,20,0.2); line-height: 1.8; margin-bottom: 1.5rem; }
+.pixel-hero p { font-size: 1.2rem; color: var(--text); max-width: 600px; margin: 0 auto 2rem; }
+.pixel-btn {
+  display: inline-block; font-family: 'Press Start 2P', monospace; font-size: 0.55rem;
+  padding: 0.875rem 2rem; background: var(--green); color: #0a0a14;
+  border: none; border-bottom: 4px solid #1a8a00; cursor: pointer;
+  transition: all 0.1s; margin: 0.5rem;
+}
+.pixel-btn:hover { transform: translateY(2px); border-bottom-width: 2px; }
+.pixel-btn.secondary { background: transparent; color: var(--cyan); border: 2px solid var(--cyan); border-bottom: 4px solid #006a8a; }
+
+/* Stats row */
+.stats-row { display: flex; justify-content: center; gap: 2rem; padding: 2rem 1.5rem; border-top: 2px solid var(--border); border-bottom: 2px solid var(--border); flex-wrap: wrap; }
+.stat-box { text-align: center; background: var(--surface); border: 2px solid var(--border); padding: 1rem 1.5rem; min-width: 110px; }
+.stat-box .val { font-family: 'Press Start 2P', monospace; font-size: 1.2rem; color: var(--cyan); display: block; }
+.stat-box .lbl { font-size: 0.9rem; color: var(--muted); display: block; margin-top: 0.25rem; }
+
+/* Quest cards */
+.quests { padding: 3rem 1.5rem; }
+.quests h2 { font-size: 0.7rem; color: var(--yellow); margin-bottom: 2rem; }
+.quest-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.quest-card { background: var(--surface); border: 2px solid var(--border); padding: 1.25rem; }
+.quest-card:hover { border-color: var(--green); box-shadow: 0 0 12px rgba(57,255,20,0.1); }
+.quest-difficulty { font-family: 'Press Start 2P', monospace; font-size: 0.45rem; margin-bottom: 0.75rem; }
+.diff-easy { color: var(--green); }
+.diff-medium { color: var(--yellow); }
+.diff-hard { color: var(--red); }
+.quest-card h3 { font-size: 1rem; color: var(--text); margin-bottom: 0.5rem; line-height: 1.4; }
+.quest-card p { color: var(--muted); font-size: 0.95rem; }
+.quest-reward { margin-top: 0.75rem; font-size: 0.9rem; color: var(--yellow); }
+
+/* Leaderboard */
+.leaderboard { padding: 0 1.5rem 3rem; }
+.leaderboard h2 { font-size: 0.7rem; color: var(--yellow); margin-bottom: 1.5rem; }
+.lb-row { display: flex; align-items: center; gap: 1rem; padding: 0.75rem; background: var(--surface); border: 1px solid var(--border); margin-bottom: 0.5rem; }
+.lb-rank { font-family: 'Press Start 2P', monospace; font-size: 0.6rem; width: 32px; color: var(--yellow); }
+.lb-name { flex: 1; font-size: 1rem; }
+.lb-xp { color: var(--cyan); font-size: 0.9rem; }
+.lb-badge { font-size: 1rem; }
+
+/* Footer */
+.pixel-footer { border-top: 4px solid var(--green); padding: 1.5rem; text-align: center; font-size: 0.4rem; color: var(--muted); }
+.pixel-footer a { color: var(--cyan); }
+
+@media (max-width: 600px) { .pixel-hero h1 { font-size: 0.65rem; } .pixel-nav { font-size: 0.4rem; gap: 0.75rem; } }

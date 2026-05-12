@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }} | Tech Kūrėjai</title>
+  <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}">
+</head>
+<body>
+  <header class="pixel-header">
+    <div class="container">
+      <div class="logo-pixel">
+        <span class="pixel-mascot">🐼</span>
+        <span>TECH KŪRĖJAI</span>
+        <span class="pixel-mascot">🦫</span>
+      </div>
+      <nav class="pixel-nav">
+        <a href="{{ "/" | relative_url }}">[HOME]</a>
+        <a href="#">[POSTS]</a>
+        <a href="#">[QUESTS]</a>
+        <a href="#">[MEMBERS]</a>
+      </nav>
+    </div>
+    <div class="xp-bar-global">
+      <div class="xp-label">COMMUNITY XP</div>
+      <div class="xp-track"><div class="xp-fill" style="width:67%"></div></div>
+      <div class="xp-value">6,720 / 10,000</div>
+    </div>
+  </header>
+  <main>{{ content }}</main>
+  <footer class="pixel-footer">
+    <div class="container">
+      © TECH KŪRĖJAI · LT IT COMMUNITY · PRESS START TO CONTRIBUTE
+    </div>
+  </footer>
+</body>
+</html>

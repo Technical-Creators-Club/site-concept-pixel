@@ -1,0 +1,6 @@
+title: "Tech Kūrėjai — Pixel"
+description: "LT IT Community — Retro 8-bit game concept"
+baseurl: "/site-concept-pixel"
+url: "https://technical-creators-club.github.io"
+markdown: kramdown
+plugins: [jekyll-feed, jekyll-seo-tag]
